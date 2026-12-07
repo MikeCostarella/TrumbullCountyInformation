@@ -41,8 +41,8 @@ export const FALLBACK_APPS = [
   { label: "Liquor Permits", kind: "Liquor Permits", href: "https://mikecostarella.github.io/OhioLiquorPermits/#/county/trumbull" },
   { label: "Parcels Map", kind: "Parcels", href: "https://mikecostarella.github.io/TrumbullCountyParcels/" },
   { label: "Precincts Map", kind: "Precincts", href: "https://mikecostarella.github.io/TrumbullCountyPrecincts/" },
-  { label: "School Districts Map", kind: "School Districts", href: "https://mikecostarella.github.io/TrumbullCountySchoolDistricts/" },
-  { label: "Schools Map", kind: "Schools", href: "https://mikecostarella.github.io/TrumbullCountySchools/" },
+  { label: "School Districts", kind: "School Districts", href: "https://mikecostarella.github.io/OhioSchoolDistricts/#/county/trumbull" },
+  { label: "Schools", kind: "Schools", href: "https://mikecostarella.github.io/OhioSchools/#/county/trumbull" },
   { label: "Voters", kind: "Voters", href: "https://mikecostarella.github.io/TrumbullCountyVoters/" },
   { label: "Water Providers", kind: "Water Providers", href: "https://mikecostarella.github.io/TrumbullCountyWaterProviders/" }
 ];
