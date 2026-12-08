@@ -155,6 +155,12 @@ body {
   padding: 13px 16px;
   font-size: 1rem;
   border: none;
+  /* iOS draws its own grey search field unless told not to; keep it white
+     with dark text on every device. */
+  -webkit-appearance: none;
+  appearance: none;
+  background: #fff;
+  color: var(--ink);
   border-radius: 10px;
   outline: none;
   box-shadow: 0 2px 10px rgba(0,0,0,0.12);
