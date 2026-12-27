@@ -22,6 +22,7 @@ export const OHIO_COUNTIES_URL = `${GH}/OhioCounties/`;
 /** The hub opened on this county's detail dialog (Apps / Media / About). */
 export const HUB_COUNTY_URL = `${OHIO_COUNTIES_URL}?county=${COUNTY.slug}`;
 export const MY_WEBSITE_URL = `${GH}/MyWebSite/`;
+export const STATEHOUSE_HOME_URL = `${GH}/StatehouseHome/`;
 export const GITHUB_REPO_URL = `https://github.com/MikeCostarella/${COUNTY.repo}`;
 export const GITHUB_ACTIONS_URL = `${GITHUB_REPO_URL}/actions`;
 

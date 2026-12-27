@@ -5,6 +5,7 @@ import {
   GITHUB_REPO_URL,
   HUB_COUNTY_URL,
   MY_WEBSITE_URL,
+  STATEHOUSE_HOME_URL,
 } from "../config/county.js";
 import { iconFor } from "../data/countyApps.js";
 
@@ -82,6 +83,8 @@ export default function MainMenu({ categories, categoryMeta, active, onPickCateg
 
       {open && (
         <div className="menu-panel" role="menu">
+          {/* Statehouse Home is always the first menu item (FleetStandards: statehouse-home). */}
+          {extLink(STATEHOUSE_HOME_URL, "Statehouse Home", "🏛️")}
           <Section title="View">
             <button type="button" role="menuitemradio" aria-checked={active === "All"}
               className={active === "All" ? "menu-item active" : "menu-item"} onClick={() => pick("All")}>
